@@ -26,7 +26,7 @@
         <!-- Header -->
         <div class="text-center mb-12">
             <h1 class="text-5xl font-bold tracking-tight mb-2">Ghosty Privacy Policy</h1>
-            <p class="text-zinc-500 dark:text-zinc-400 text-sm font-medium">Effective Date: November 9, 2026</p>
+            <p class="text-zinc-500 dark:text-zinc-400 text-sm font-medium">Effective Date: December 2, 2026</p>
             <div class="mt-4 inline-flex items-center gap-2 text-xs bg-white dark:bg-zinc-900 px-4 py-2 rounded-full border border-zinc-200 dark:border-zinc-800">
                 <div class="w-2 h-2 bg-green-500 rounded-full animate-pulse"></div>
                 Privacy-first by design
@@ -36,10 +36,10 @@
         <!-- Intro -->
         <div class="prose dark:prose-invert max-w-none text-lg">
             <p class="text-xl">Ghosty ("we," "us," or "the App") is a privacy-first app for iPhone, iPad, and Mac developed by <strong>Christian Festa LLC</strong>.</p>
-            <p>It is a privacy firewall that runs on your device: it inspects the domain lookups your apps make, answers the ones on your blocklists locally, and forwards the rest to the DNS resolver you choose. Blocking uses curated categories you can toggle on or off and domains you add yourself (up to 10 in the free tier, unlimited in Premium). Premium also shows every lookup (the free tier shows only blocked entries), longer Insights history, real-time protection, and a choice of resolver. On the Mac, Premium also shows which app made each lookup and lets you exempt an app from filtering. All filtering runs locally on your iPhone, iPad, or Mac.</p>
+            <p>It is a privacy firewall that runs on your device: it inspects the domain lookups your apps make, answers the ones on your blocklists locally, and forwards the rest to the DNS resolver you choose. Blocking uses curated categories you can toggle on or off and domains you add yourself (up to 10 in the free tier, unlimited in Premium). Premium also shows every lookup (the free tier shows only blocked entries), longer Insights history, Advanced blocking lists, real-time protection, and a choice of resolver. On the Mac, Premium also shows which app made each lookup and lets you exempt an app from filtering. All filtering runs locally on your iPhone, iPad, or Mac.</p>
            
             <p class="font-semibold text-2xl mt-10 mb-2 text-red-600 dark:text-red-400">We do not collect any information about what you browse or block.</p>
-            <p class="text-xl font-medium">Lookups, domains, IP addresses, and your blocklists never leave your device. The only data Ghosty ever sends is optional, anonymous usage reports, which are <strong>off by default</strong> and described below.</p>
+            <p class="text-xl font-medium">The names of the sites, trackers, and apps your device looks up or uses, your IP address, and your blocklists never leave your device. Ghosty sends data in only two cases, both described below: optional, anonymous usage reports, which are <strong>off by default</strong>; and, with Premium on iOS, iPadOS, or macOS 27 and Apple Intelligence on, a few counts about what was blocked, sent to Apple to write the summaries on Insights.</p>
         </div>
 
         <div class="my-12 border-t border-zinc-200 dark:border-zinc-800"></div>
@@ -48,7 +48,7 @@
         <div class="prose dark:prose-invert max-w-none">
             <h2>Information We Do Not Collect</h2>
             <ul class="space-y-4 text-base">
-                <li><strong>All filtering happens locally on your device.</strong> No data about connections, blocked entries, custom domains, or traffic logs ever leaves your device or reaches our servers (or anyone else's).</li>
+                <li><strong>All filtering happens locally on your device.</strong> No domain names, connection details, custom domains, or traffic logs ever leave your device, and nothing about your activity ever reaches our servers. The one thing that can leave is the set of counts described under &ldquo;AI Insights&rdquo; below.</li>
                 <li>Your added domains and toggle settings for curated categories are stored only in secure local storage on your device. Curated lists (if updated) are downloaded as public, non-personalized files with no user identifiers attached.</li>
                 <li><strong>Traffic viewing:</strong> Premium users see full local traffic logs exclusively on-device. Free users see only blocked entries. These logs are never transmitted.</li>
                 <li><strong>Which app made a lookup (Mac only):</strong> on the Mac, Ghosty notes the app behind each lookup by its signing identifier (for example, com.apple.Safari) so it can show activity by app and apply your per-app rules. This stays on your Mac and is never sent anywhere, including in usage reports.</li>
@@ -65,14 +65,23 @@
                 <li><strong>Where it goes:</strong> reports are delivered only to TelemetryDeck (telemetrydeck.com), an analytics service designed for anonymous, privacy-preserving usage statistics. They are used for analytics only and are not used for tracking or advertising.</li>
             </ul>
 
+            <h2>AI Insights (Premium, iOS, iPadOS, and macOS 27 or later)</h2>
+            <p>The Insights tab works out what stood out (your busiest day, the tracker blocked most often, and so on) on your device. If you have Premium, your device runs iOS, iPadOS, or macOS 27 or later, and Apple Intelligence is turned on, Ghosty also asks Apple Intelligence to write one sentence for each of these.</p>
+            <ul class="space-y-4 text-base">
+                <li><strong>What is sent:</strong> how many lookups were blocked, when (the hour or day), the names of Ghosty's categories (for example, &ldquo;Analytics&rdquo;), the names of the companies behind trackers on Ghosty's built-in lists (for example, &ldquo;Google&rdquo;), and percentages worked out from those numbers.</li>
+                <li><strong>What is never sent:</strong> the names of sites, trackers, or apps (on the Mac, including the apps that made the lookups), your list of lookups, your blocklist, your IP address, or anything that identifies you.</li>
+                <li><strong>Where it goes:</strong> to Apple's Private Cloud Compute, through the system's own Apple Intelligence feature. Apple describes Private Cloud Compute as processing a request only to produce the response, without storing it. We never receive it.</li>
+                <li><strong>How to stop it:</strong> turn off Apple Intelligence in your device's Settings. Without Premium, or on earlier versions of the system, nothing is sent and the same information is shown in Ghosty's own words.</li>
+            </ul>
+
             <h2>Data Storage</h2>
             <p>All your settings, custom lists, and local logs remain on your device, in the app's own sandboxed storage. They are never sent to us. Like other app data, they can be included in your own device backups (such as iCloud Backup or Time Machine), which Apple and you control and we cannot access. On iPhone and iPad, deleting the app removes all local data. On the Mac, use Settings › Privacy › Erase all activity before deleting the app if you want its activity removed as well.</p>
 
             <h2>Sharing or Selling Data</h2>
-            <p>We do not share, sell, or disclose any data. The only third party that receives anything is TelemetryDeck, and only the anonymous usage counts described above, only while usage reports are switched on.</p>
+            <p>We do not share, sell, or disclose any data. Only two other parties ever receive anything: TelemetryDeck, which receives the anonymous usage counts described above, only while usage reports are switched on; and Apple, which receives the counts described under &ldquo;AI Insights&rdquo;, only under the conditions given there.</p>
 
             <h2>Security</h2>
-            <p>Your privacy is protected by design—nothing ever leaves your device. The app follows Apple's security guidelines and runs in Apple's sandboxed environment.</p>
+            <p>Your privacy is protected by design: the names of the sites, trackers, and apps on your device never leave it. The app follows Apple's security guidelines and runs in Apple's sandboxed environment.</p>
 
             <h2>Children's Privacy</h2>
             <p>Ghosty is not directed at children under 13 and does not knowingly process data from anyone.</p>
